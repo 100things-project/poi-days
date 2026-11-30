@@ -1,7 +1,7 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-11-29T10:56:48+09:00",
+  "generatedAt": "2026-11-30T11:34:41+09:00",
   "items": [
     {
       "id": "146c7fab93ee7ea08269",
@@ -84,16 +84,6 @@
       "official": true
     },
     {
-      "id": "6c44af68efebf3a69698",
-      "site": "warau",
-      "siteName": "ワラウ",
-      "date": "2026-11-17",
-      "title": "【予告】読んで貯める ステップUPキャンペーン開催のお知らせ",
-      "category": "キャンペーン",
-      "sourceUrl": "https://www.warau.jp/service/info/permalink/3165/",
-      "official": true
-    },
-    {
       "id": "53bad78fd7d84c82b8e7",
       "site": "warau",
       "siteName": "ワラウ",
@@ -121,6 +111,16 @@
       "title": "【予告】最大1,840pt！Qoo10 メガ割 × ワラウでおトク",
       "category": "お知らせ",
       "sourceUrl": "https://www.warau.jp/service/info/permalink/3180/",
+      "official": true
+    },
+    {
+      "id": "19d7a2ecca9b322f691a",
+      "site": "warau",
+      "siteName": "ワラウ",
+      "date": "2026-11-12",
+      "title": "【お詫びとご報告】ドットマネーへのポイント交換再開のお知らせ",
+      "category": "交換",
+      "sourceUrl": "https://www.warau.jp/service/info/permalink/3182/",
       "official": true
     },
     {
@@ -191,27 +191,27 @@
       "fetchedAt": null,
       "sourceUrl": "https://pc.moppy.jp/news/",
       "count": 0,
-      "lastErrorAt": "2026-11-29T10:56:46+09:00",
+      "lastErrorAt": "2026-11-30T11:34:37+09:00",
       "lastError": "no dated official news links found"
     },
     "hapitas": {
       "name": "ハピタス",
       "status": "ok",
-      "fetchedAt": "2026-11-29T10:56:46+09:00",
+      "fetchedAt": "2026-11-30T11:34:39+09:00",
       "sourceUrl": "https://hapitas.jp/notifications/list",
       "count": 6
     },
     "warau": {
       "name": "ワラウ",
       "status": "ok",
-      "fetchedAt": "2026-11-29T10:56:47+09:00",
+      "fetchedAt": "2026-11-30T11:34:40+09:00",
       "sourceUrl": "https://www.warau.jp/service/info/",
       "count": 10
     },
     "chobirich": {
       "name": "ちょびリッチ",
       "status": "ok",
-      "fetchedAt": "2026-11-29T10:56:48+09:00",
+      "fetchedAt": "2026-11-30T11:34:41+09:00",
       "sourceUrl": "https://help.chobirich.com/",
       "count": 2
     }

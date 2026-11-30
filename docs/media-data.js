@@ -25,42 +25,20 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "1,500P",
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=102667&track_ref=car",
         "href": "https://pc.moppy.jp/ad/detail.php?site_id=102667&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
-        "title": "※11/30まで高還元※NURO 光（戸建て・マンション）",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "40,000P",
-        "checkedAt": "2026-11-29",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=141162&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=141162&track_ref=car",
-        "image": "visuals/about.svg"
-      },
-      {
-        "title": "※最大合計20,600円相当※楽天カード【最短10日でポイントGET】",
+        "title": "楽天カード【最短10日でポイントGET】",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
         "rewardText": "10,000P",
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=100822&track_ref=car",
         "href": "https://pc.moppy.jp/ad/detail.php?site_id=100822&track_ref=car",
-        "image": "visuals/about.svg"
-      },
-      {
-        "title": "※高還元※【2枚持ちOK】三井住友カード Mastercard（NL）",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "10,000P",
-        "checkedAt": "2026-11-29",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=162383&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=162383&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
@@ -69,33 +47,55 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "18,000P",
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=159738&track_ref=car",
         "href": "https://pc.moppy.jp/ad/detail.php?site_id=159738&track_ref=car",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "【大好評につき過去最高還元！】三菱ＵＦＪカード",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "15,000P",
+        "checkedAt": "2026-11-30",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=157374&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=157374&track_ref=car",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "※高還元※【2枚持ちOK】三井住友カード Mastercard（NL）",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "10,000P",
+        "checkedAt": "2026-11-30",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=162383&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=162383&track_ref=car",
         "image": "visuals/about.svg"
       }
     ],
     "hapitas": [
-      {
-        "title": "【30日まで★限界還元】JCB CARD W/JCB CARD W plus L",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "20,000pt",
-        "checkedAt": "2026-11-29",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/73806/apn/ranking_all_1",
-        "href": "https://hapitas.jp/item/detail/itemid/73806/apn/ranking_all_1",
-        "image": "visuals/about.svg"
-      },
       {
         "title": "【11/30まで緊急アップ！】新規povo2.0プランのeSIM有効化 3日以内のトッピング購入",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
         "rewardText": "6,500pt",
-        "checkedAt": "2026-11-29",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/94134/apn/ranking_all_2",
-        "href": "https://hapitas.jp/item/detail/itemid/94134/apn/ranking_all_2",
+        "checkedAt": "2026-11-30",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/94134/apn/ranking_all_1",
+        "href": "https://hapitas.jp/item/detail/itemid/94134/apn/ranking_all_1",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "【最終日★これ以上ない還元】JCB CARD W/JCB CARD W plus L",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "20,000pt",
+        "checkedAt": "2026-11-30",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/73806/apn/ranking_all_2",
+        "href": "https://hapitas.jp/item/detail/itemid/73806/apn/ranking_all_2",
         "image": "visuals/about.svg"
       },
       {
@@ -104,9 +104,20 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "1,500pt",
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "sourceHref": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_3",
         "href": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_3",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "楽天カード【最短10日でハピタスポイント付与】",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "10,000pt",
+        "checkedAt": "2026-11-30",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/1594/apn/ranking_all_4",
+        "href": "https://hapitas.jp/item/detail/itemid/1594/apn/ranking_all_4",
         "image": "visuals/about.svg"
       },
       {
@@ -115,20 +126,9 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "13,000pt",
-        "checkedAt": "2026-11-29",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_4",
-        "href": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_4",
-        "image": "visuals/about.svg"
-      },
-      {
-        "title": "11/30 AM10時まで最大20,600円相当★楽天カード【最短10日でハピタスポイント付与】",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "10,000pt",
-        "checkedAt": "2026-11-29",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/1594/apn/ranking_all_5",
-        "href": "https://hapitas.jp/item/detail/itemid/1594/apn/ranking_all_5",
+        "checkedAt": "2026-11-30",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_5",
+        "href": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_5",
         "image": "visuals/about.svg"
       }
     ],
@@ -139,7 +139,7 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "1%",
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=137795&pl=pc_rnkngPg_all",
         "href": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=137795&pl=pc_rnkngPg_all",
         "image": "visuals/about.svg"
@@ -150,9 +150,20 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "1%",
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200192&pl=pc_rnkngPg_all",
         "href": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200192&pl=pc_rnkngPg_all",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "みずほ銀行 口座開設",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "8,600pt",
+        "checkedAt": "2026-11-30",
+        "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209438&pl=pc_rnkngPg_all",
+        "href": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209438&pl=pc_rnkngPg_all",
         "image": "visuals/about.svg"
       },
       {
@@ -161,20 +172,9 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "15,000pt",
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207299&pl=pc_rnkngPg_all",
         "href": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207299&pl=pc_rnkngPg_all",
-        "image": "visuals/about.svg"
-      },
-      {
-        "title": "みずほ銀行 口座開設",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "13,100pt",
-        "checkedAt": "2026-11-29",
-        "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209657&pl=pc_rnkngPg_all",
-        "href": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209657&pl=pc_rnkngPg_all",
         "image": "visuals/about.svg"
       },
       {
@@ -183,7 +183,7 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "10,000pt",
-        "checkedAt": "2026-11-29",
+        "checkedAt": "2026-11-30",
         "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209689&pl=pc_rnkngPg_all",
         "href": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209689&pl=pc_rnkngPg_all",
         "image": "visuals/about.svg"
@@ -417,19 +417,19 @@ window.POI_DAYS_MEDIA = {
     "moppy": {
       "status": "ok",
       "stale": false,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-11-30",
       "sourceUrl": "https://pc.moppy.jp/ad/category_ranking/list.php"
     },
     "hapitas": {
       "status": "ok",
       "stale": false,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-11-30",
       "sourceUrl": "https://hapitas.jp/ranking/"
     },
     "warau": {
       "status": "ok",
       "stale": false,
-      "checkedAt": "2026-11-29",
+      "checkedAt": "2026-11-30",
       "sourceUrl": "https://www.warau.jp/contents/point/ranking/"
     },
     "chobirich": {
@@ -440,11 +440,11 @@ window.POI_DAYS_MEDIA = {
     }
   },
   "recommendation": {
-    "siteId": "warau",
-    "siteName": "ワラウ",
-    "title": "楽天市場",
-    "rewardText": "1%",
-    "checkedAt": "2026-11-29",
-    "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=137795&pl=pc_rnkngPg_all"
+    "siteId": "hapitas",
+    "siteName": "ハピタス",
+    "title": "【11/30まで緊急アップ！】新規povo2.0プランのeSIM有効化 3日以内のトッピング購入",
+    "rewardText": "6,500pt",
+    "checkedAt": "2026-11-30",
+    "sourceHref": "https://hapitas.jp/item/detail/itemid/94134/apn/ranking_all_1"
   }
 };
