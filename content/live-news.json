@@ -1,8 +1,18 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-03T01:40:08+09:00",
+  "generatedAt": "2026-12-04T05:57:27+09:00",
   "items": [
+    {
+      "id": "531af58160c99ba16db6",
+      "site": "warau",
+      "siteName": "ワラウ",
+      "date": "2026-12-04",
+      "title": "対象のアンケート回答でコイン25%増量キャンペーン",
+      "category": "キャンペーン",
+      "sourceUrl": "https://www.warau.jp/service/info/permalink/3199/",
+      "official": true
+    },
     {
       "id": "2a7c36334232dca75744",
       "site": "warau",
@@ -114,16 +124,6 @@
       "official": true
     },
     {
-      "id": "3db230a6c5cb2f037fa8",
-      "site": "warau",
-      "siteName": "ワラウ",
-      "date": "2026-11-17",
-      "title": "全員最大50コイン獲得！じゃんけんちゃん ステップアップキャンペーン",
-      "category": "キャンペーン",
-      "sourceUrl": "https://www.warau.jp/service/info/permalink/3161/",
-      "official": true
-    },
-    {
       "id": "eb3143578b62949ff509",
       "site": "hapitas",
       "siteName": "ハピタス",
@@ -191,27 +191,27 @@
       "fetchedAt": null,
       "sourceUrl": "https://pc.moppy.jp/news/",
       "count": 0,
-      "lastErrorAt": "2026-12-03T01:40:05+09:00",
+      "lastErrorAt": "2026-12-04T05:57:25+09:00",
       "lastError": "no dated official news links found"
     },
     "hapitas": {
       "name": "ハピタス",
       "status": "ok",
-      "fetchedAt": "2026-12-03T01:40:06+09:00",
+      "fetchedAt": "2026-12-04T05:57:26+09:00",
       "sourceUrl": "https://hapitas.jp/notifications/list",
       "count": 6
     },
     "warau": {
       "name": "ワラウ",
       "status": "ok",
-      "fetchedAt": "2026-12-03T01:40:07+09:00",
+      "fetchedAt": "2026-12-04T05:57:27+09:00",
       "sourceUrl": "https://www.warau.jp/service/info/",
       "count": 10
     },
     "chobirich": {
       "name": "ちょびリッチ",
       "status": "ok",
-      "fetchedAt": "2026-12-03T01:40:08+09:00",
+      "fetchedAt": "2026-12-04T05:57:27+09:00",
       "sourceUrl": "https://help.chobirich.com/",
       "count": 2
     }
