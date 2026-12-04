@@ -1,7 +1,7 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-04T05:57:20+09:00",
+  "generatedAt": "2026-12-04T19:34:33+09:00",
   "sites": {
     "moppy": {
       "name": "モッピー",
@@ -9,11 +9,20 @@
       "status": "ok",
       "stale": false,
       "sourceUrl": "https://pc.moppy.jp/ad/category_ranking/list.php",
-      "fetchedAt": "2026-12-04T05:57:21+09:00",
+      "fetchedAt": "2026-12-04T19:34:35+09:00",
       "checkedAt": "2026-12-04",
       "items": [
         {
           "rank": 1,
+          "title": "※6日まで17,000P※三菱UFJ eスマート証券（旧：auカブコム証券）",
+          "rewardText": "17,000P",
+          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=147395&track_ref=car",
+          "sample": false,
+          "verified": true,
+          "checkedAt": "2026-12-04"
+        },
+        {
+          "rank": 2,
           "title": "【大好評につき過去最高還元！】三菱ＵＦＪカード",
           "rewardText": "15,000P",
           "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=157374&track_ref=car",
@@ -22,7 +31,7 @@
           "checkedAt": "2026-12-04"
         },
         {
-          "rank": 2,
+          "rank": 3,
           "title": "みずほ銀行 口座開設",
           "rewardText": "8,000P",
           "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=160628&track_ref=car",
@@ -31,28 +40,19 @@
           "checkedAt": "2026-12-04"
         },
         {
-          "rank": 3,
-          "title": "※6日まで限定UP※三菱UFJ eスマート証券（旧：auカブコム証券）",
-          "rewardText": "17,000P",
-          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=147395&track_ref=car",
-          "sample": false,
-          "verified": true,
-          "checkedAt": "2026-12-04"
-        },
-        {
           "rank": 4,
-          "title": "auひかり",
-          "rewardText": "50,000P",
-          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=154946&track_ref=car",
+          "title": "※12/6まで15,000P※三井住友カード（NL）",
+          "rewardText": "15,000P",
+          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=149052&track_ref=car",
           "sample": false,
           "verified": true,
           "checkedAt": "2026-12-04"
         },
         {
           "rank": 5,
-          "title": "※予定数に達し次第終了※三菱ＵＦＪカード（アメリカン・エキスプレス®限定）",
-          "rewardText": "16,000P",
-          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=161684&track_ref=car",
+          "title": "auひかり",
+          "rewardText": "50,000P",
+          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=154946&track_ref=car",
           "sample": false,
           "verified": true,
           "checkedAt": "2026-12-04"
@@ -65,7 +65,7 @@
       "status": "ok",
       "stale": false,
       "sourceUrl": "https://hapitas.jp/ranking/",
-      "fetchedAt": "2026-12-04T05:57:23+09:00",
+      "fetchedAt": "2026-12-04T19:34:36+09:00",
       "checkedAt": "2026-12-04",
       "items": [
         {
@@ -79,36 +79,36 @@
         },
         {
           "rank": 2,
-          "title": "【業界最高水準★最大12,500pt】楽天銀行 口座開設",
+          "title": "PR【最大2,500pt!】※みんなで金利UP※【SBI新生銀行】口座開設",
           "rewardText": "1,500pt",
-          "sourceHref": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_2",
+          "sourceHref": "https://hapitas.jp/item/detail/itemid/102317/apn/ranking_all_2",
           "sample": false,
           "verified": true,
           "checkedAt": "2026-12-04"
         },
         {
           "rank": 3,
-          "title": "【最大37,500円相当】三井住友カード（NL）",
-          "rewardText": "13,500pt",
-          "sourceHref": "https://hapitas.jp/item/detail/itemid/91934/apn/ranking_all_3",
+          "title": "【業界最高水準★最大12,500pt】楽天銀行 口座開設",
+          "rewardText": "1,500pt",
+          "sourceHref": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_3",
           "sample": false,
           "verified": true,
           "checkedAt": "2026-12-04"
         },
         {
           "rank": 4,
-          "title": "【大好評につき過去最高還元！】三菱ＵＦＪカード",
-          "rewardText": "15,000pt",
-          "sourceHref": "https://hapitas.jp/item/detail/itemid/94544/apn/ranking_all_4",
+          "title": "【最大37,500円相当】三井住友カード（NL）",
+          "rewardText": "13,500pt",
+          "sourceHref": "https://hapitas.jp/item/detail/itemid/91934/apn/ranking_all_4",
           "sample": false,
           "verified": true,
           "checkedAt": "2026-12-04"
         },
         {
           "rank": 5,
-          "title": "【PR】※最大2,500pt※SBI新生銀行（口座開設）",
-          "rewardText": "1,500pt",
-          "sourceHref": "https://hapitas.jp/item/detail/itemid/102317/apn/ranking_all_5",
+          "title": "【大好評につき過去最高還元！】三菱ＵＦＪカード",
+          "rewardText": "15,000pt",
+          "sourceHref": "https://hapitas.jp/item/detail/itemid/94544/apn/ranking_all_5",
           "sample": false,
           "verified": true,
           "checkedAt": "2026-12-04"
@@ -121,7 +121,7 @@
       "status": "ok",
       "stale": false,
       "sourceUrl": "https://www.warau.jp/contents/point/ranking/",
-      "fetchedAt": "2026-12-04T05:57:24+09:00",
+      "fetchedAt": "2026-12-04T19:34:37+09:00",
       "checkedAt": "2026-12-04",
       "items": [
         {
@@ -228,8 +228,8 @@
           "checkedAt": "2026-10-16"
         }
       ],
-      "lastErrorAt": "2026-12-04T05:57:25+09:00",
-      "lastError": "expected 5 ranking rows, got 0"
+      "lastErrorAt": "2026-12-04T19:34:37+09:00",
+      "lastError": "403 Client Error: Forbidden for url: https://www.chobirich.com/georestricted/index.html"
     }
   }
 }
