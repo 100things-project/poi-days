@@ -20,58 +20,58 @@ window.POI_DAYS_MEDIA = {
   "rankings": {
     "moppy": [
       {
-        "title": "【大好評につき過去最高還元！】三菱ＵＦＪカード",
+        "title": "三菱UFJ eスマート証券（旧：auカブコム証券）",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
         "rewardText": "15,000P",
-        "checkedAt": "2026-12-06",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=157374&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=157374&track_ref=car",
-        "image": "visuals/about.svg"
-      },
-      {
-        "title": "※6日まで17,000P※三菱UFJ eスマート証券（旧：auカブコム証券）",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "17,000P",
-        "checkedAt": "2026-12-06",
+        "checkedAt": "2026-12-07",
         "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=147395&track_ref=car",
         "href": "https://pc.moppy.jp/ad/detail.php?site_id=147395&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
-        "title": "【12/5まで超還元】SBI証券 こども口座",
+        "title": "【大好評につき過去最高還元！】三菱ＵＦＪカード",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "9,000P",
-        "checkedAt": "2026-12-06",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=162169&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=162169&track_ref=car",
+        "rewardText": "15,000P",
+        "checkedAt": "2026-12-07",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=157374&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=157374&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
-        "title": "auひかり",
+        "title": "還元UP！※口座開設＆入金で33,000円相当※【三井住友銀行】Olive口座開設",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "50,000P",
-        "checkedAt": "2026-12-06",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=154946&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=154946&track_ref=car",
+        "rewardText": "4,400P",
+        "checkedAt": "2026-12-07",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
-        "title": "※予定数に達し次第終了※三菱ＵＦＪカード（アメリカン・エキスプレス®限定）",
+        "title": "※超還元UP※【今だけ基本料金6ヶ月半額】エネワンでんき",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "16,000P",
-        "checkedAt": "2026-12-06",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=161684&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=161684&track_ref=car",
+        "rewardText": "25,000P",
+        "checkedAt": "2026-12-07",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=158120&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=158120&track_ref=car",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "※合計13,000P※楽天銀行 口座開設",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "1,500P",
+        "checkedAt": "2026-12-07",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=102667&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=102667&track_ref=car",
         "image": "visuals/about.svg"
       }
     ],
@@ -82,42 +82,20 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "12,000pt",
-        "checkedAt": "2026-12-06",
+        "checkedAt": "2026-12-07",
         "sourceHref": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_1",
         "href": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_1",
         "image": "visuals/about.svg"
       },
       {
-        "title": "【最大40,000円相当】三井住友カード（NL）",
+        "title": "【最大37,500円相当】三井住友カード（NL）",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "16,000pt",
-        "checkedAt": "2026-12-06",
+        "rewardText": "13,500pt",
+        "checkedAt": "2026-12-07",
         "sourceHref": "https://hapitas.jp/item/detail/itemid/91934/apn/ranking_all_2",
         "href": "https://hapitas.jp/item/detail/itemid/91934/apn/ranking_all_2",
-        "image": "visuals/about.svg"
-      },
-      {
-        "title": "PR【最大2,500pt!】※みんなで金利UP※【SBI新生銀行】口座開設",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "1,500pt",
-        "checkedAt": "2026-12-06",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/102317/apn/ranking_all_3",
-        "href": "https://hapitas.jp/item/detail/itemid/102317/apn/ranking_all_3",
-        "image": "visuals/about.svg"
-      },
-      {
-        "title": "コスモ・ザ・カード・オーパス（Mastercard・15L以上の給油）",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "11,000pt",
-        "checkedAt": "2026-12-06",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/102530/apn/ranking_all_4",
-        "href": "https://hapitas.jp/item/detail/itemid/102530/apn/ranking_all_4",
         "image": "visuals/about.svg"
       },
       {
@@ -126,33 +104,55 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "0.5%",
-        "checkedAt": "2026-12-06",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_5",
-        "href": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_5",
+        "checkedAt": "2026-12-07",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_3",
+        "href": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_3",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "PR【最大2,500pt!】※みんなで金利UP※【SBI新生銀行】口座開設",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "1,500pt",
+        "checkedAt": "2026-12-07",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/102317/apn/ranking_all_4",
+        "href": "https://hapitas.jp/item/detail/itemid/102317/apn/ranking_all_4",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "コスモ・ザ・カード・オーパス（Mastercard・15L以上の給油）",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "11,000pt",
+        "checkedAt": "2026-12-07",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/102530/apn/ranking_all_5",
+        "href": "https://hapitas.jp/item/detail/itemid/102530/apn/ranking_all_5",
         "image": "visuals/about.svg"
       }
     ],
     "warau": [
-      {
-        "title": "楽天市場",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "1%",
-        "checkedAt": "2026-12-06",
-        "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=137795&pl=pc_rnkngPg_all",
-        "href": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=137795&pl=pc_rnkngPg_all",
-        "image": "visuals/about.svg"
-      },
       {
         "title": "Yahoo!ショッピング",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
         "rewardText": "1%",
-        "checkedAt": "2026-12-06",
+        "checkedAt": "2026-12-07",
         "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200192&pl=pc_rnkngPg_all",
         "href": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200192&pl=pc_rnkngPg_all",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "楽天市場",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "1%",
+        "checkedAt": "2026-12-07",
+        "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=137795&pl=pc_rnkngPg_all",
+        "href": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=137795&pl=pc_rnkngPg_all",
         "image": "visuals/about.svg"
       },
       {
@@ -161,18 +161,18 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "10,000pt",
-        "checkedAt": "2026-12-06",
+        "checkedAt": "2026-12-07",
         "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209886&pl=pc_rnkngPg_all",
         "href": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209886&pl=pc_rnkngPg_all",
         "image": "visuals/about.svg"
       },
       {
-        "title": "三菱UFJカード",
+        "title": "【大好評につき過去最高還元！】三菱ＵＦＪカード",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
         "rewardText": "15,000pt",
-        "checkedAt": "2026-12-06",
+        "checkedAt": "2026-12-07",
         "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207299&pl=pc_rnkngPg_all",
         "href": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207299&pl=pc_rnkngPg_all",
         "image": "visuals/about.svg"
@@ -183,7 +183,7 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "16%",
-        "checkedAt": "2026-12-06",
+        "checkedAt": "2026-12-07",
         "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208497&pl=pc_rnkngPg_all",
         "href": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=208497&pl=pc_rnkngPg_all",
         "image": "visuals/about.svg"
@@ -417,19 +417,19 @@ window.POI_DAYS_MEDIA = {
     "moppy": {
       "status": "ok",
       "stale": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "sourceUrl": "https://pc.moppy.jp/ad/category_ranking/list.php"
     },
     "hapitas": {
       "status": "ok",
       "stale": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "sourceUrl": "https://hapitas.jp/ranking/"
     },
     "warau": {
       "status": "ok",
       "stale": false,
-      "checkedAt": "2026-12-06",
+      "checkedAt": "2026-12-07",
       "sourceUrl": "https://www.warau.jp/contents/point/ranking/"
     },
     "chobirich": {
@@ -440,11 +440,11 @@ window.POI_DAYS_MEDIA = {
     }
   },
   "recommendation": {
-    "siteId": "hapitas",
-    "siteName": "ハピタス",
-    "title": "SBI証券（新規口座開設+50,000円以上入金）",
-    "rewardText": "12,000pt",
-    "checkedAt": "2026-12-06",
-    "sourceHref": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_1"
+    "siteId": "moppy",
+    "siteName": "モッピー",
+    "title": "三菱UFJ eスマート証券（旧：auカブコム証券）",
+    "rewardText": "15,000P",
+    "checkedAt": "2026-12-07",
+    "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=147395&track_ref=car"
   }
 };
