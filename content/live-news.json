@@ -1,8 +1,28 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-10T18:18:29+09:00",
+  "generatedAt": "2026-12-11T19:50:33+09:00",
   "items": [
+    {
+      "id": "c8596850e270d41fdc56",
+      "site": "chobirich",
+      "siteName": "ちょびリッチ",
+      "date": "2026-12-11",
+      "title": "【交換先メンテナンス】 OZmallのＯＺポイント",
+      "category": "重要",
+      "sourceUrl": "https://help.chobirich.com/#block-412bff5a9dce8053ad97f4b1d033c1fb",
+      "official": true
+    },
+    {
+      "id": "74920042b851fad5600c",
+      "site": "warau",
+      "siteName": "ワラウ",
+      "date": "2026-12-11",
+      "title": "【ウエル活】12月のポイント交換は18日（金）19:00までにお済ませください",
+      "category": "交換",
+      "sourceUrl": "https://www.warau.jp/service/info/permalink/3205/",
+      "official": true
+    },
     {
       "id": "be6d19d0e0027a48982f",
       "site": "warau",
@@ -84,16 +104,6 @@
       "official": true
     },
     {
-      "id": "c8596850e270d41fdc56",
-      "site": "chobirich",
-      "siteName": "ちょびリッチ",
-      "date": "2026-11-20",
-      "title": "【交換先メンテナンス終了】 PeX/Amazonギフト側の緊急メンテナンス終了しました。",
-      "category": "重要",
-      "sourceUrl": "https://help.chobirich.com/#block-412bff5a9dce8053ad97f4b1d033c1fb",
-      "official": true
-    },
-    {
       "id": "834fe57d297c8df441a0",
       "site": "warau",
       "siteName": "ワラウ",
@@ -101,26 +111,6 @@
       "title": "読んで貯める ステップUPキャンペーン第1弾のお知らせ",
       "category": "キャンペーン",
       "sourceUrl": "https://www.warau.jp/service/info/permalink/3167/",
-      "official": true
-    },
-    {
-      "id": "0022216c16f3dcae2a5d",
-      "site": "chobirich",
-      "siteName": "ちょびリッチ",
-      "date": "2026-11-20",
-      "title": "【提携先メンテンナンス】 テンタメ側の緊急メンテナンス終了しました。",
-      "category": "重要",
-      "sourceUrl": "https://help.chobirich.com/#block-41dbff5a9dce804cb554d2f3bd8b8538",
-      "official": true
-    },
-    {
-      "id": "4ff42181ca985c05e0d4",
-      "site": "warau",
-      "siteName": "ワラウ",
-      "date": "2026-11-19",
-      "title": "【緊急】メンテナンスのお知らせ（11月19日 22:30〜）",
-      "category": "重要",
-      "sourceUrl": "https://www.warau.jp/service/info/permalink/3192/",
       "official": true
     },
     {
@@ -191,29 +181,29 @@
       "fetchedAt": null,
       "sourceUrl": "https://pc.moppy.jp/news/",
       "count": 0,
-      "lastErrorAt": "2026-12-10T18:18:27+09:00",
+      "lastErrorAt": "2026-12-11T19:50:30+09:00",
       "lastError": "no dated official news links found"
     },
     "hapitas": {
       "name": "ハピタス",
       "status": "ok",
-      "fetchedAt": "2026-12-10T18:18:27+09:00",
+      "fetchedAt": "2026-12-11T19:50:31+09:00",
       "sourceUrl": "https://hapitas.jp/notifications/list",
       "count": 6
     },
     "warau": {
       "name": "ワラウ",
       "status": "ok",
-      "fetchedAt": "2026-12-10T18:18:28+09:00",
+      "fetchedAt": "2026-12-11T19:50:32+09:00",
       "sourceUrl": "https://www.warau.jp/service/info/",
       "count": 10
     },
     "chobirich": {
       "name": "ちょびリッチ",
       "status": "ok",
-      "fetchedAt": "2026-12-10T18:18:29+09:00",
+      "fetchedAt": "2026-12-11T19:50:33+09:00",
       "sourceUrl": "https://help.chobirich.com/",
-      "count": 2
+      "count": 1
     }
   }
 }
