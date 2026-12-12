@@ -1,7 +1,7 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-11T19:50:24+09:00",
+  "generatedAt": "2026-12-12T19:55:56+09:00",
   "sites": {
     "moppy": {
       "name": "モッピー",
@@ -9,8 +9,8 @@
       "status": "ok",
       "stale": false,
       "sourceUrl": "https://pc.moppy.jp/ad/category_ranking/list.php",
-      "fetchedAt": "2026-12-11T19:50:26+09:00",
-      "checkedAt": "2026-12-11",
+      "fetchedAt": "2026-12-12T19:55:57+09:00",
+      "checkedAt": "2026-12-12",
       "items": [
         {
           "rank": 1,
@@ -19,43 +19,43 @@
           "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=157374&track_ref=car",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-12"
         },
         {
           "rank": 2,
-          "title": "アイフル",
-          "rewardText": "15,000P",
-          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=159738&track_ref=car",
+          "title": "還元UP！※口座開設＆入金で33,000円相当※【三井住友銀行】Olive口座開設",
+          "rewardText": "4,400P",
+          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-12"
         },
         {
           "rank": 3,
-          "title": "※過去最高42,000P※みずほ銀行 法人口座",
-          "rewardText": "40,000P",
-          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=161933&track_ref=car",
+          "title": "DARWIN funding 50万以上の出資完了（ダーウィンファンディング）",
+          "rewardText": "120,000P",
+          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=154759&track_ref=car",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-12"
         },
         {
           "rank": 4,
+          "title": "※13日まで限定★UP※JCBカード S/ジェーシービーカードエス",
+          "rewardText": "14,000P",
+          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=157048&track_ref=car",
+          "sample": false,
+          "verified": true,
+          "checkedAt": "2026-12-12"
+        },
+        {
+          "rank": 5,
           "title": "UC法人カードBiz",
           "rewardText": "25,000P",
           "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=162436&track_ref=car",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-11"
-        },
-        {
-          "rank": 5,
-          "title": "※年末キャンペーン実施中※くじらファンディング[50万円以上の一括投資]",
-          "rewardText": "70,000P",
-          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=162130&track_ref=car",
-          "sample": false,
-          "verified": true,
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-12"
         }
       ]
     },
@@ -65,17 +65,17 @@
       "status": "ok",
       "stale": false,
       "sourceUrl": "https://hapitas.jp/ranking/",
-      "fetchedAt": "2026-12-11T19:50:27+09:00",
-      "checkedAt": "2026-12-11",
+      "fetchedAt": "2026-12-12T19:55:59+09:00",
+      "checkedAt": "2026-12-12",
       "items": [
         {
           "rank": 1,
-          "title": "SBI証券（新規口座開設+50,000円以上入金）",
-          "rewardText": "13,000pt",
-          "sourceHref": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_1",
+          "title": "12/18まで独占超還元⭐コスモ・ザ・カード・オーパス（Mastercard・15L以上の給油）",
+          "rewardText": "14,000pt",
+          "sourceHref": "https://hapitas.jp/item/detail/itemid/102530/apn/ranking_all_1",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-12"
         },
         {
           "rank": 2,
@@ -84,16 +84,16 @@
           "sourceHref": "https://hapitas.jp/item/detail/itemid/104957/apn/ranking_all_2",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-12"
         },
         {
           "rank": 3,
-          "title": "【業界最高水準★最大13,500pt】楽天銀行 口座開設",
-          "rewardText": "1,500pt",
-          "sourceHref": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_3",
+          "title": "SBI証券（新規口座開設+50,000円以上入金）",
+          "rewardText": "13,000pt",
+          "sourceHref": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_3",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-12"
         },
         {
           "rank": 4,
@@ -102,16 +102,16 @@
           "sourceHref": "https://hapitas.jp/item/detail/itemid/102317/apn/ranking_all_4",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-12"
         },
         {
           "rank": 5,
-          "title": "【大好評につき過去最高還元！】三菱ＵＦＪカード",
-          "rewardText": "15,000pt",
-          "sourceHref": "https://hapitas.jp/item/detail/itemid/94544/apn/ranking_all_5",
+          "title": "【即増量キャンペーン実施中！】ふるなびマネー",
+          "rewardText": "0.5%",
+          "sourceHref": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_5",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-12"
         }
       ]
     },
@@ -121,8 +121,8 @@
       "status": "ok",
       "stale": false,
       "sourceUrl": "https://www.warau.jp/contents/point/ranking/",
-      "fetchedAt": "2026-12-11T19:50:28+09:00",
-      "checkedAt": "2026-12-11",
+      "fetchedAt": "2026-12-12T19:56:00+09:00",
+      "checkedAt": "2026-12-12",
       "items": [
         {
           "rank": 1,
@@ -131,7 +131,7 @@
           "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=137795&pl=pc_rnkngPg_all",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-12"
         },
         {
           "rank": 2,
@@ -140,25 +140,25 @@
           "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200192&pl=pc_rnkngPg_all",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-12"
         },
         {
           "rank": 3,
-          "title": "三菱UFJカード",
+          "title": "みずほ銀行 口座開設",
+          "rewardText": "15,100pt",
+          "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209973&pl=pc_rnkngPg_all",
+          "sample": false,
+          "verified": true,
+          "checkedAt": "2026-12-12"
+        },
+        {
+          "rank": 4,
+          "title": "【大好評につき過去最高還元！】三菱ＵＦＪカード",
           "rewardText": "15,000pt",
           "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207299&pl=pc_rnkngPg_all",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-11"
-        },
-        {
-          "rank": 4,
-          "title": "みずほ銀行 口座開設",
-          "rewardText": "13,100pt",
-          "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210101&pl=pc_rnkngPg_all",
-          "sample": false,
-          "verified": true,
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-12"
         },
         {
           "rank": 5,
@@ -167,7 +167,7 @@
           "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209886&pl=pc_rnkngPg_all",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-11"
+          "checkedAt": "2026-12-12"
         }
       ]
     },
@@ -228,8 +228,8 @@
           "checkedAt": "2026-10-16"
         }
       ],
-      "lastErrorAt": "2026-12-11T19:50:29+09:00",
-      "lastError": "expected 5 ranking rows, got 0"
+      "lastErrorAt": "2026-12-12T19:56:01+09:00",
+      "lastError": "403 Client Error: Forbidden for url: https://www.chobirich.com/georestricted/index.html"
     }
   }
 }
