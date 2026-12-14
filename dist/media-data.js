@@ -25,9 +25,20 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "120,000P",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-14",
         "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=154759&track_ref=car",
         "href": "https://pc.moppy.jp/ad/detail.php?site_id=154759&track_ref=car",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "CAMEL(キャメル)[200万円以上の投資完了]",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "240,000P",
+        "checkedAt": "2026-12-14",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=159710&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=159710&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
@@ -36,42 +47,31 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "4,400P",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-14",
         "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
         "href": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
-        "title": "※13日まで限定★UP※JCBカード S/ジェーシービーカードエス",
+        "title": "【今だけ基本料金6ヶ月半額】エネワンでんき",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "14,000P",
-        "checkedAt": "2026-12-13",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=157048&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=157048&track_ref=car",
-        "image": "visuals/about.svg"
-      },
-      {
-        "title": "CAMEL[100万円以上の投資完了]",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "120,000P",
-        "checkedAt": "2026-12-13",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=159581&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=159581&track_ref=car",
-        "image": "visuals/about.svg"
-      },
-      {
-        "title": "※12/13まで超還元UP※【今だけ基本料金6ヶ月半額】エネワンでんき",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "25,000P",
-        "checkedAt": "2026-12-13",
+        "rewardText": "22,000P",
+        "checkedAt": "2026-12-14",
         "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=158120&track_ref=car",
         "href": "https://pc.moppy.jp/ad/detail.php?site_id=158120&track_ref=car",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "【大好評につき過去最高還元！】三菱ＵＦＪカード",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "15,000P",
+        "checkedAt": "2026-12-14",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=157374&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=157374&track_ref=car",
         "image": "visuals/about.svg"
       }
     ],
@@ -82,7 +82,7 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "14,000pt",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-14",
         "sourceHref": "https://hapitas.jp/item/detail/itemid/102530/apn/ranking_all_1",
         "href": "https://hapitas.jp/item/detail/itemid/102530/apn/ranking_all_1",
         "image": "visuals/about.svg"
@@ -93,20 +93,9 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "13,000pt",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-14",
         "sourceHref": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_2",
         "href": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_2",
-        "image": "visuals/about.svg"
-      },
-      {
-        "title": "PR【最大2,500pt!】※みんなで金利UP※【SBI新生銀行】口座開設",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "1,500pt",
-        "checkedAt": "2026-12-13",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/102317/apn/ranking_all_3",
-        "href": "https://hapitas.jp/item/detail/itemid/102317/apn/ranking_all_3",
         "image": "visuals/about.svg"
       },
       {
@@ -115,20 +104,31 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "0.5%",
-        "checkedAt": "2026-12-13",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_4",
-        "href": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_4",
+        "checkedAt": "2026-12-14",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_3",
+        "href": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_3",
         "image": "visuals/about.svg"
       },
       {
-        "title": "【最大40,000円相当】三井住友カード（NL）",
+        "title": "【月額】Disney+ (ディズニープラス)【dアカウント以外】",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "16,000pt",
-        "checkedAt": "2026-12-13",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/91934/apn/ranking_all_5",
-        "href": "https://hapitas.jp/item/detail/itemid/91934/apn/ranking_all_5",
+        "rewardText": "2,600pt",
+        "checkedAt": "2026-12-14",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/81509/apn/ranking_all_4",
+        "href": "https://hapitas.jp/item/detail/itemid/81509/apn/ranking_all_4",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "【業界最高水準★最大13,500pt】楽天銀行 口座開設",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "1,500pt",
+        "checkedAt": "2026-12-14",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_5",
+        "href": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_5",
         "image": "visuals/about.svg"
       }
     ],
@@ -139,20 +139,9 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "1%",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-14",
         "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=137795&pl=pc_rnkngPg_all",
         "href": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=137795&pl=pc_rnkngPg_all",
-        "image": "visuals/about.svg"
-      },
-      {
-        "title": "エポスカード",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "10,000pt",
-        "checkedAt": "2026-12-13",
-        "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209623&pl=pc_rnkngPg_all",
-        "href": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209623&pl=pc_rnkngPg_all",
         "image": "visuals/about.svg"
       },
       {
@@ -161,20 +150,20 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "1%",
-        "checkedAt": "2026-12-13",
+        "checkedAt": "2026-12-14",
         "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200192&pl=pc_rnkngPg_all",
         "href": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=200192&pl=pc_rnkngPg_all",
         "image": "visuals/about.svg"
       },
       {
-        "title": "みずほ銀行 口座開設",
+        "title": "エポスカード",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "15,100pt",
-        "checkedAt": "2026-12-13",
-        "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209973&pl=pc_rnkngPg_all",
-        "href": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209973&pl=pc_rnkngPg_all",
+        "rewardText": "10,000pt",
+        "checkedAt": "2026-12-14",
+        "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209623&pl=pc_rnkngPg_all",
+        "href": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=209623&pl=pc_rnkngPg_all",
         "image": "visuals/about.svg"
       },
       {
@@ -183,9 +172,20 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "15,000pt",
-        "checkedAt": "2026-12-13",
-        "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207299&pl=pc_rnkngPg_all",
-        "href": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=207299&pl=pc_rnkngPg_all",
+        "checkedAt": "2026-12-14",
+        "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210250&pl=pc_rnkngPg_all",
+        "href": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210250&pl=pc_rnkngPg_all",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "みずほ銀行 口座開設",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "13,100pt",
+        "checkedAt": "2026-12-14",
+        "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210101&pl=pc_rnkngPg_all",
+        "href": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=210101&pl=pc_rnkngPg_all",
         "image": "visuals/about.svg"
       }
     ],
@@ -417,19 +417,19 @@ window.POI_DAYS_MEDIA = {
     "moppy": {
       "status": "ok",
       "stale": false,
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "sourceUrl": "https://pc.moppy.jp/ad/category_ranking/list.php"
     },
     "hapitas": {
       "status": "ok",
       "stale": false,
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "sourceUrl": "https://hapitas.jp/ranking/"
     },
     "warau": {
       "status": "ok",
       "stale": false,
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2026-12-14",
       "sourceUrl": "https://www.warau.jp/contents/point/ranking/"
     },
     "chobirich": {
@@ -440,11 +440,11 @@ window.POI_DAYS_MEDIA = {
     }
   },
   "recommendation": {
-    "siteId": "moppy",
-    "siteName": "モッピー",
-    "title": "DARWIN funding 50万以上の出資完了（ダーウィンファンディング）",
-    "rewardText": "120,000P",
-    "checkedAt": "2026-12-13",
-    "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=154759&track_ref=car"
+    "siteId": "warau",
+    "siteName": "ワラウ",
+    "title": "楽天市場",
+    "rewardText": "1%",
+    "checkedAt": "2026-12-14",
+    "sourceHref": "https://www.warau.jp/contents/point/pointEntrance.php?point_id=137795&pl=pc_rnkngPg_all"
   }
 };
