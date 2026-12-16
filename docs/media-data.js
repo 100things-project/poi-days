@@ -20,17 +20,6 @@ window.POI_DAYS_MEDIA = {
   "rankings": {
     "moppy": [
       {
-        "title": "※独占20,000P※【三井住友銀行】Olive口座開設",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "4,400P",
-        "checkedAt": "2026-12-16",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
-        "image": "visuals/about.svg"
-      },
-      {
         "title": "【大好評につき過去最高還元！】三菱ＵＦＪカード",
         "category": "公式ランキング",
         "sample": false,
@@ -42,36 +31,47 @@ window.POI_DAYS_MEDIA = {
         "image": "visuals/about.svg"
       },
       {
+        "title": "※合計13,000P※楽天銀行 口座開設",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "1,500P",
+        "checkedAt": "2026-12-16",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=102667&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=102667&track_ref=car",
+        "image": "visuals/about.svg"
+      },
+      {
         "title": "DARWIN funding 50万以上の出資完了（ダーウィンファンディング）",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "120,000P",
+        "rewardText": "150,000P",
         "checkedAt": "2026-12-16",
         "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=154759&track_ref=car",
         "href": "https://pc.moppy.jp/ad/detail.php?site_id=154759&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
-        "title": "※過去最高還元※TSON FUNDING【100万円投資完了】運用期間短期1年未満",
+        "title": "※独占20,000P※【三井住友銀行】Olive口座開設",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "100,000P",
+        "rewardText": "4,400P",
         "checkedAt": "2026-12-16",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=158016&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=158016&track_ref=car",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
-        "title": "SBI証券（新規口座開設+50,000円以上入金）",
+        "title": "SBI証券 こども口座",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "13,000P",
+        "rewardText": "9,000P",
         "checkedAt": "2026-12-16",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=120788&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=120788&track_ref=car",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=162169&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=162169&track_ref=car",
         "image": "visuals/about.svg"
       }
     ],
@@ -121,14 +121,14 @@ window.POI_DAYS_MEDIA = {
         "image": "visuals/about.svg"
       },
       {
-        "title": "【業界最高水準★最大13,500pt】楽天銀行 口座開設",
+        "title": "【大好評につき過去最高還元！】三菱ＵＦＪカード",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "1,500pt",
+        "rewardText": "15,000pt",
         "checkedAt": "2026-12-16",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_5",
-        "href": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_5",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/94544/apn/ranking_all_5",
+        "href": "https://hapitas.jp/item/detail/itemid/94544/apn/ranking_all_5",
         "image": "visuals/about.svg"
       }
     ],
@@ -427,8 +427,8 @@ window.POI_DAYS_MEDIA = {
       "sourceUrl": "https://hapitas.jp/ranking/"
     },
     "warau": {
-      "status": "ok",
-      "stale": false,
+      "status": "stale",
+      "stale": true,
       "checkedAt": "2026-12-16",
       "sourceUrl": "https://www.warau.jp/contents/point/ranking/"
     },
@@ -440,11 +440,11 @@ window.POI_DAYS_MEDIA = {
     }
   },
   "recommendation": {
-    "siteId": "moppy",
-    "siteName": "モッピー",
-    "title": "※独占20,000P※【三井住友銀行】Olive口座開設",
-    "rewardText": "4,400P",
+    "siteId": "hapitas",
+    "siteName": "ハピタス",
+    "title": "12/18まで独占超還元⭐コスモ・ザ・カード・オーパス（Mastercard・15L以上の給油）",
+    "rewardText": "14,000pt",
     "checkedAt": "2026-12-16",
-    "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car"
+    "sourceHref": "https://hapitas.jp/item/detail/itemid/102530/apn/ranking_all_1"
   }
 };

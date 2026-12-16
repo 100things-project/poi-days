@@ -1,7 +1,7 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-16T00:20:50+09:00",
+  "generatedAt": "2026-12-16T18:28:11+09:00",
   "sites": {
     "moppy": {
       "name": "モッピー",
@@ -9,20 +9,11 @@
       "status": "ok",
       "stale": false,
       "sourceUrl": "https://pc.moppy.jp/ad/category_ranking/list.php",
-      "fetchedAt": "2026-12-16T00:20:51+09:00",
+      "fetchedAt": "2026-12-16T18:28:12+09:00",
       "checkedAt": "2026-12-16",
       "items": [
         {
           "rank": 1,
-          "title": "※独占20,000P※【三井住友銀行】Olive口座開設",
-          "rewardText": "4,400P",
-          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
-          "sample": false,
-          "verified": true,
-          "checkedAt": "2026-12-16"
-        },
-        {
-          "rank": 2,
           "title": "【大好評につき過去最高還元！】三菱ＵＦＪカード",
           "rewardText": "15,000P",
           "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=157374&track_ref=car",
@@ -31,9 +22,18 @@
           "checkedAt": "2026-12-16"
         },
         {
+          "rank": 2,
+          "title": "※合計13,000P※楽天銀行 口座開設",
+          "rewardText": "1,500P",
+          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=102667&track_ref=car",
+          "sample": false,
+          "verified": true,
+          "checkedAt": "2026-12-16"
+        },
+        {
           "rank": 3,
           "title": "DARWIN funding 50万以上の出資完了（ダーウィンファンディング）",
-          "rewardText": "120,000P",
+          "rewardText": "150,000P",
           "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=154759&track_ref=car",
           "sample": false,
           "verified": true,
@@ -41,18 +41,18 @@
         },
         {
           "rank": 4,
-          "title": "※過去最高還元※TSON FUNDING【100万円投資完了】運用期間短期1年未満",
-          "rewardText": "100,000P",
-          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=158016&track_ref=car",
+          "title": "※独占20,000P※【三井住友銀行】Olive口座開設",
+          "rewardText": "4,400P",
+          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
           "sample": false,
           "verified": true,
           "checkedAt": "2026-12-16"
         },
         {
           "rank": 5,
-          "title": "SBI証券（新規口座開設+50,000円以上入金）",
-          "rewardText": "13,000P",
-          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=120788&track_ref=car",
+          "title": "SBI証券 こども口座",
+          "rewardText": "9,000P",
+          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=162169&track_ref=car",
           "sample": false,
           "verified": true,
           "checkedAt": "2026-12-16"
@@ -65,7 +65,7 @@
       "status": "ok",
       "stale": false,
       "sourceUrl": "https://hapitas.jp/ranking/",
-      "fetchedAt": "2026-12-16T00:20:52+09:00",
+      "fetchedAt": "2026-12-16T18:28:14+09:00",
       "checkedAt": "2026-12-16",
       "items": [
         {
@@ -106,9 +106,9 @@
         },
         {
           "rank": 5,
-          "title": "【業界最高水準★最大13,500pt】楽天銀行 口座開設",
-          "rewardText": "1,500pt",
-          "sourceHref": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_5",
+          "title": "【大好評につき過去最高還元！】三菱ＵＦＪカード",
+          "rewardText": "15,000pt",
+          "sourceHref": "https://hapitas.jp/item/detail/itemid/94544/apn/ranking_all_5",
           "sample": false,
           "verified": true,
           "checkedAt": "2026-12-16"
@@ -118,8 +118,8 @@
     "warau": {
       "name": "ワラウ",
       "scope": "総合",
-      "status": "ok",
-      "stale": false,
+      "status": "stale",
+      "stale": true,
       "sourceUrl": "https://www.warau.jp/contents/point/ranking/",
       "fetchedAt": "2026-12-16T00:20:53+09:00",
       "checkedAt": "2026-12-16",
@@ -169,7 +169,9 @@
           "verified": true,
           "checkedAt": "2026-12-16"
         }
-      ]
+      ],
+      "lastErrorAt": "2026-12-16T18:28:14+09:00",
+      "lastError": "unsafe public source URL"
     },
     "chobirich": {
       "name": "ちょびリッチ",
@@ -228,8 +230,8 @@
           "checkedAt": "2026-10-16"
         }
       ],
-      "lastErrorAt": "2026-12-16T00:20:54+09:00",
-      "lastError": "expected 5 ranking rows, got 0"
+      "lastErrorAt": "2026-12-16T18:28:15+09:00",
+      "lastError": "403 Client Error: Forbidden for url: https://www.chobirich.com/georestricted/index.html"
     }
   }
 }
