@@ -1,8 +1,18 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-18T09:20:48+09:00",
+  "generatedAt": "2026-12-19T09:13:25+09:00",
   "items": [
+    {
+      "id": "bf1e7c09d500807169b7",
+      "site": "warau",
+      "siteName": "ワラウ",
+      "date": "2026-12-18",
+      "title": "メンテナンスのお知らせ（12月22日 午前7:00〜午前10:00）",
+      "category": "重要",
+      "sourceUrl": "https://www.warau.jp/service/info/permalink/3210/",
+      "official": true
+    },
     {
       "id": "3476416d637cb09ea1ba",
       "site": "warau",
@@ -114,16 +124,6 @@
       "official": true
     },
     {
-      "id": "0ef90413279306bd0619",
-      "site": "warau",
-      "siteName": "ワラウ",
-      "date": "2026-11-24",
-      "title": "【総額50,000pt】買い回り山分けキャンペーン",
-      "category": "キャンペーン",
-      "sourceUrl": "https://www.warau.jp/service/info/permalink/3190/",
-      "official": true
-    },
-    {
       "id": "eb3143578b62949ff509",
       "site": "hapitas",
       "siteName": "ハピタス",
@@ -191,27 +191,27 @@
       "fetchedAt": null,
       "sourceUrl": "https://pc.moppy.jp/news/",
       "count": 0,
-      "lastErrorAt": "2026-12-18T09:20:44+09:00",
+      "lastErrorAt": "2026-12-19T09:13:22+09:00",
       "lastError": "no dated official news links found"
     },
     "hapitas": {
       "name": "ハピタス",
       "status": "ok",
-      "fetchedAt": "2026-12-18T09:20:45+09:00",
+      "fetchedAt": "2026-12-19T09:13:23+09:00",
       "sourceUrl": "https://hapitas.jp/notifications/list",
       "count": 7
     },
     "warau": {
       "name": "ワラウ",
       "status": "ok",
-      "fetchedAt": "2026-12-18T09:20:46+09:00",
+      "fetchedAt": "2026-12-19T09:13:24+09:00",
       "sourceUrl": "https://www.warau.jp/service/info/",
       "count": 10
     },
     "chobirich": {
       "name": "ちょびリッチ",
       "status": "ok",
-      "fetchedAt": "2026-12-18T09:20:48+09:00",
+      "fetchedAt": "2026-12-19T09:13:25+09:00",
       "sourceUrl": "https://help.chobirich.com/",
       "count": 1
     }
