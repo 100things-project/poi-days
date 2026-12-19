@@ -20,25 +20,14 @@ window.POI_DAYS_MEDIA = {
   "rankings": {
     "moppy": [
       {
-        "title": "DARWIN funding (ダーウィンファンディング) 50万以上の出資完了 (2回目以降出資)",
+        "title": "DARWIN funding 50万以上の出資完了（ダーウィンファンディング）",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "100,000P",
-        "checkedAt": "2026-12-19",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=161818&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=161818&track_ref=car",
-        "image": "visuals/about.svg"
-      },
-      {
-        "title": "【大好評につき過去最高還元！】三菱ＵＦＪカード",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "15,000P",
-        "checkedAt": "2026-12-19",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=157374&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=157374&track_ref=car",
+        "rewardText": "150,000P",
+        "checkedAt": "2026-12-20",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=154759&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=154759&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
@@ -47,20 +36,31 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "4,400P",
-        "checkedAt": "2026-12-19",
+        "checkedAt": "2026-12-20",
         "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
         "href": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
-        "title": "DARWIN funding 50万以上の出資完了（ダーウィンファンディング）",
+        "title": "【大好評につき過去最高還元！】三菱ＵＦＪカード",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "150,000P",
-        "checkedAt": "2026-12-19",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=154759&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=154759&track_ref=car",
+        "rewardText": "15,000P",
+        "checkedAt": "2026-12-20",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=157374&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=157374&track_ref=car",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "DARWIN funding (ダーウィンファンディング) 50万以上の出資完了 (2回目以降出資)",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "100,000P",
+        "checkedAt": "2026-12-20",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=161818&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=161818&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
@@ -69,7 +69,7 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "1,500P",
-        "checkedAt": "2026-12-19",
+        "checkedAt": "2026-12-20",
         "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=102667&track_ref=car",
         "href": "https://pc.moppy.jp/ad/detail.php?site_id=102667&track_ref=car",
         "image": "visuals/about.svg"
@@ -77,47 +77,14 @@ window.POI_DAYS_MEDIA = {
     ],
     "hapitas": [
       {
-        "title": "コスモ・ザ・カード・オーパス（Mastercard・15L以上の給油）",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "8,800pt",
-        "checkedAt": "2026-12-19",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/102530/apn/ranking_all_1",
-        "href": "https://hapitas.jp/item/detail/itemid/102530/apn/ranking_all_1",
-        "image": "visuals/about.svg"
-      },
-      {
         "title": "【即増量キャンペーン実施中！】ふるなびマネー",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
         "rewardText": "0.5%",
-        "checkedAt": "2026-12-19",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_2",
-        "href": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_2",
-        "image": "visuals/about.svg"
-      },
-      {
-        "title": "【大好評につき過去最高還元！】三菱ＵＦＪカード",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "15,000pt",
-        "checkedAt": "2026-12-19",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/94544/apn/ranking_all_3",
-        "href": "https://hapitas.jp/item/detail/itemid/94544/apn/ranking_all_3",
-        "image": "visuals/about.svg"
-      },
-      {
-        "title": "★ハピ爆実施中★P-oneカード＜Standard＞",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "9,000pt",
-        "checkedAt": "2026-12-19",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/97990/apn/ranking_all_4",
-        "href": "https://hapitas.jp/item/detail/itemid/97990/apn/ranking_all_4",
+        "checkedAt": "2026-12-20",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_1",
+        "href": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_1",
         "image": "visuals/about.svg"
       },
       {
@@ -126,9 +93,42 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "8,000pt",
-        "checkedAt": "2026-12-19",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_5",
-        "href": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_5",
+        "checkedAt": "2026-12-20",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_2",
+        "href": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_2",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "★ハピ爆最終日★P-oneカード＜Standard＞",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "9,000pt",
+        "checkedAt": "2026-12-20",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/97990/apn/ranking_all_3",
+        "href": "https://hapitas.jp/item/detail/itemid/97990/apn/ranking_all_3",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "【大好評につき過去最高還元！】三菱ＵＦＪカード",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "15,000pt",
+        "checkedAt": "2026-12-20",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/94544/apn/ranking_all_4",
+        "href": "https://hapitas.jp/item/detail/itemid/94544/apn/ranking_all_4",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "20日まで高還元！エポスカード【最短4日付与】",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "15,000pt",
+        "checkedAt": "2026-12-20",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/97154/apn/ranking_all_5",
+        "href": "https://hapitas.jp/item/detail/itemid/97154/apn/ranking_all_5",
         "image": "visuals/about.svg"
       }
     ],
@@ -417,13 +417,13 @@ window.POI_DAYS_MEDIA = {
     "moppy": {
       "status": "ok",
       "stale": false,
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "sourceUrl": "https://pc.moppy.jp/ad/category_ranking/list.php"
     },
     "hapitas": {
       "status": "ok",
       "stale": false,
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "sourceUrl": "https://hapitas.jp/ranking/"
     },
     "warau": {
@@ -440,11 +440,11 @@ window.POI_DAYS_MEDIA = {
     }
   },
   "recommendation": {
-    "siteId": "moppy",
-    "siteName": "モッピー",
-    "title": "DARWIN funding (ダーウィンファンディング) 50万以上の出資完了 (2回目以降出資)",
-    "rewardText": "100,000P",
-    "checkedAt": "2026-12-19",
-    "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=161818&track_ref=car"
+    "siteId": "hapitas",
+    "siteName": "ハピタス",
+    "title": "【即増量キャンペーン実施中！】ふるなびマネー",
+    "rewardText": "0.5%",
+    "checkedAt": "2026-12-20",
+    "sourceHref": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_1"
   }
 };
