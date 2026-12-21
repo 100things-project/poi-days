@@ -20,25 +20,14 @@ window.POI_DAYS_MEDIA = {
   "rankings": {
     "moppy": [
       {
-        "title": "DARWIN funding 50万以上の出資完了（ダーウィンファンディング）",
+        "title": "【12/26まで過去最高還元】コスモ・ザ・カード・オーパス（Mastercard限定）",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "150,000P",
-        "checkedAt": "2026-12-20",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=154759&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=154759&track_ref=car",
-        "image": "visuals/about.svg"
-      },
-      {
-        "title": "※12/27まで！過去最高★24,000P※【三井住友銀行】Olive口座開設",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "4,400P",
-        "checkedAt": "2026-12-20",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
+        "rewardText": "13,000P",
+        "checkedAt": "2026-12-21",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=162474&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=162474&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
@@ -47,20 +36,20 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "15,000P",
-        "checkedAt": "2026-12-20",
+        "checkedAt": "2026-12-21",
         "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=157374&track_ref=car",
         "href": "https://pc.moppy.jp/ad/detail.php?site_id=157374&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
-        "title": "DARWIN funding (ダーウィンファンディング) 50万以上の出資完了 (2回目以降出資)",
+        "title": "※12/27まで！過去最高★24,000P※【三井住友銀行】Olive口座開設",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "100,000P",
-        "checkedAt": "2026-12-20",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=161818&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=161818&track_ref=car",
+        "rewardText": "4,400P",
+        "checkedAt": "2026-12-21",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
@@ -69,9 +58,20 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "1,500P",
-        "checkedAt": "2026-12-20",
+        "checkedAt": "2026-12-21",
         "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=102667&track_ref=car",
         "href": "https://pc.moppy.jp/ad/detail.php?site_id=102667&track_ref=car",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "不動産会社で相談中の方にオススメ!! 不動産投資のセカンドオピニオン【無料】",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "65,000P",
+        "checkedAt": "2026-12-21",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=142186&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=142186&track_ref=car",
         "image": "visuals/about.svg"
       }
     ],
@@ -82,9 +82,20 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "0.5%",
-        "checkedAt": "2026-12-20",
+        "checkedAt": "2026-12-21",
         "sourceHref": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_1",
         "href": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_1",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "★超還元は継続中★P-oneカード＜Standard＞",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "8,000pt",
+        "checkedAt": "2026-12-21",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/97990/apn/ranking_all_2",
+        "href": "https://hapitas.jp/item/detail/itemid/97990/apn/ranking_all_2",
         "image": "visuals/about.svg"
       },
       {
@@ -93,40 +104,29 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "8,000pt",
-        "checkedAt": "2026-12-20",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_2",
-        "href": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_2",
+        "checkedAt": "2026-12-21",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_3",
+        "href": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_3",
         "image": "visuals/about.svg"
       },
       {
-        "title": "★ハピ爆最終日★P-oneカード＜Standard＞",
+        "title": "【最大12,000円相当】三菱ＵＦＪ銀行 口座開設",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "9,000pt",
-        "checkedAt": "2026-12-20",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/97990/apn/ranking_all_3",
-        "href": "https://hapitas.jp/item/detail/itemid/97990/apn/ranking_all_3",
+        "rewardText": "4,000pt",
+        "checkedAt": "2026-12-21",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/92479/apn/ranking_all_4",
+        "href": "https://hapitas.jp/item/detail/itemid/92479/apn/ranking_all_4",
         "image": "visuals/about.svg"
       },
       {
-        "title": "【大好評につき過去最高還元！】三菱ＵＦＪカード",
+        "title": "エポスカード【最短4日付与】",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "15,000pt",
-        "checkedAt": "2026-12-20",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/94544/apn/ranking_all_4",
-        "href": "https://hapitas.jp/item/detail/itemid/94544/apn/ranking_all_4",
-        "image": "visuals/about.svg"
-      },
-      {
-        "title": "20日まで高還元！エポスカード【最短4日付与】",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "15,000pt",
-        "checkedAt": "2026-12-20",
+        "rewardText": "12,000pt",
+        "checkedAt": "2026-12-21",
         "sourceHref": "https://hapitas.jp/item/detail/itemid/97154/apn/ranking_all_5",
         "href": "https://hapitas.jp/item/detail/itemid/97154/apn/ranking_all_5",
         "image": "visuals/about.svg"
@@ -417,13 +417,13 @@ window.POI_DAYS_MEDIA = {
     "moppy": {
       "status": "ok",
       "stale": false,
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-21",
       "sourceUrl": "https://pc.moppy.jp/ad/category_ranking/list.php"
     },
     "hapitas": {
       "status": "ok",
       "stale": false,
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-21",
       "sourceUrl": "https://hapitas.jp/ranking/"
     },
     "warau": {
@@ -440,11 +440,11 @@ window.POI_DAYS_MEDIA = {
     }
   },
   "recommendation": {
-    "siteId": "hapitas",
-    "siteName": "ハピタス",
-    "title": "【即増量キャンペーン実施中！】ふるなびマネー",
-    "rewardText": "0.5%",
-    "checkedAt": "2026-12-20",
-    "sourceHref": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_1"
+    "siteId": "moppy",
+    "siteName": "モッピー",
+    "title": "【12/26まで過去最高還元】コスモ・ザ・カード・オーパス（Mastercard限定）",
+    "rewardText": "13,000P",
+    "checkedAt": "2026-12-21",
+    "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=162474&track_ref=car"
   }
 };

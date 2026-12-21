@@ -1,7 +1,7 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-20T08:47:48+09:00",
+  "generatedAt": "2026-12-21T09:18:36+09:00",
   "sites": {
     "moppy": {
       "name": "モッピー",
@@ -9,53 +9,53 @@
       "status": "ok",
       "stale": false,
       "sourceUrl": "https://pc.moppy.jp/ad/category_ranking/list.php",
-      "fetchedAt": "2026-12-20T08:47:49+09:00",
-      "checkedAt": "2026-12-20",
+      "fetchedAt": "2026-12-21T09:18:38+09:00",
+      "checkedAt": "2026-12-21",
       "items": [
         {
           "rank": 1,
-          "title": "DARWIN funding 50万以上の出資完了（ダーウィンファンディング）",
-          "rewardText": "150,000P",
-          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=154759&track_ref=car",
+          "title": "【12/26まで過去最高還元】コスモ・ザ・カード・オーパス（Mastercard限定）",
+          "rewardText": "13,000P",
+          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=162474&track_ref=car",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         },
         {
           "rank": 2,
-          "title": "※12/27まで！過去最高★24,000P※【三井住友銀行】Olive口座開設",
-          "rewardText": "4,400P",
-          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
-          "sample": false,
-          "verified": true,
-          "checkedAt": "2026-12-20"
-        },
-        {
-          "rank": 3,
           "title": "【大好評につき過去最高還元！】三菱ＵＦＪカード",
           "rewardText": "15,000P",
           "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=157374&track_ref=car",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
+        },
+        {
+          "rank": 3,
+          "title": "※12/27まで！過去最高★24,000P※【三井住友銀行】Olive口座開設",
+          "rewardText": "4,400P",
+          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
+          "sample": false,
+          "verified": true,
+          "checkedAt": "2026-12-21"
         },
         {
           "rank": 4,
-          "title": "DARWIN funding (ダーウィンファンディング) 50万以上の出資完了 (2回目以降出資)",
-          "rewardText": "100,000P",
-          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=161818&track_ref=car",
-          "sample": false,
-          "verified": true,
-          "checkedAt": "2026-12-20"
-        },
-        {
-          "rank": 5,
           "title": "※合計13,000P※楽天銀行 口座開設",
           "rewardText": "1,500P",
           "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=102667&track_ref=car",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
+        },
+        {
+          "rank": 5,
+          "title": "不動産会社で相談中の方にオススメ!! 不動産投資のセカンドオピニオン【無料】",
+          "rewardText": "65,000P",
+          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=142186&track_ref=car",
+          "sample": false,
+          "verified": true,
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -65,8 +65,8 @@
       "status": "ok",
       "stale": false,
       "sourceUrl": "https://hapitas.jp/ranking/",
-      "fetchedAt": "2026-12-20T08:47:50+09:00",
-      "checkedAt": "2026-12-20",
+      "fetchedAt": "2026-12-21T09:18:40+09:00",
+      "checkedAt": "2026-12-21",
       "items": [
         {
           "rank": 1,
@@ -75,43 +75,43 @@
           "sourceHref": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_1",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         },
         {
           "rank": 2,
-          "title": "SBI証券（新規口座開設+50,000円以上入金）",
+          "title": "★超還元は継続中★P-oneカード＜Standard＞",
           "rewardText": "8,000pt",
-          "sourceHref": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_2",
+          "sourceHref": "https://hapitas.jp/item/detail/itemid/97990/apn/ranking_all_2",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         },
         {
           "rank": 3,
-          "title": "★ハピ爆最終日★P-oneカード＜Standard＞",
-          "rewardText": "9,000pt",
-          "sourceHref": "https://hapitas.jp/item/detail/itemid/97990/apn/ranking_all_3",
+          "title": "SBI証券（新規口座開設+50,000円以上入金）",
+          "rewardText": "8,000pt",
+          "sourceHref": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_3",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         },
         {
           "rank": 4,
-          "title": "【大好評につき過去最高還元！】三菱ＵＦＪカード",
-          "rewardText": "15,000pt",
-          "sourceHref": "https://hapitas.jp/item/detail/itemid/94544/apn/ranking_all_4",
+          "title": "【最大12,000円相当】三菱ＵＦＪ銀行 口座開設",
+          "rewardText": "4,000pt",
+          "sourceHref": "https://hapitas.jp/item/detail/itemid/92479/apn/ranking_all_4",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         },
         {
           "rank": 5,
-          "title": "20日まで高還元！エポスカード【最短4日付与】",
-          "rewardText": "15,000pt",
+          "title": "エポスカード【最短4日付与】",
+          "rewardText": "12,000pt",
           "sourceHref": "https://hapitas.jp/item/detail/itemid/97154/apn/ranking_all_5",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-20"
+          "checkedAt": "2026-12-21"
         }
       ]
     },
@@ -170,7 +170,7 @@
           "checkedAt": "2026-12-16"
         }
       ],
-      "lastErrorAt": "2026-12-20T08:47:51+09:00",
+      "lastErrorAt": "2026-12-21T09:18:40+09:00",
       "lastError": "unsafe public source URL"
     },
     "chobirich": {
@@ -230,7 +230,7 @@
           "checkedAt": "2026-10-16"
         }
       ],
-      "lastErrorAt": "2026-12-20T08:47:52+09:00",
+      "lastErrorAt": "2026-12-21T09:18:41+09:00",
       "lastError": "403 Client Error: Forbidden for url: https://www.chobirich.com/georestricted/index.html"
     }
   }
