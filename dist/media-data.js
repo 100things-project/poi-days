@@ -25,20 +25,9 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "13,000P",
-        "checkedAt": "2026-12-24",
+        "checkedAt": "2026-12-25",
         "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=162474&track_ref=car",
         "href": "https://pc.moppy.jp/ad/detail.php?site_id=162474&track_ref=car",
-        "image": "visuals/about.svg"
-      },
-      {
-        "title": "みずほ銀行 法人口座",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "48,000P",
-        "checkedAt": "2026-12-24",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=161933&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=161933&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
@@ -47,77 +36,77 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "4,400P",
-        "checkedAt": "2026-12-24",
+        "checkedAt": "2026-12-25",
         "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
         "href": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
-        "title": "【大好評につき過去最高還元！】三菱ＵＦＪカード",
+        "title": "三井住友カード Trunkオーナーズ ゴールド",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "15,000P",
-        "checkedAt": "2026-12-24",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=157374&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=157374&track_ref=car",
+        "rewardText": "24,000P",
+        "checkedAt": "2026-12-25",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=161166&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=161166&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
-        "title": "※合計13,000P※楽天銀行 口座開設",
+        "title": "ALTERNA（オルタナ）【200万円取引】",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "1,500P",
-        "checkedAt": "2026-12-24",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=102667&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=102667&track_ref=car",
+        "rewardText": "70,000P",
+        "checkedAt": "2026-12-25",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=160479&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=160479&track_ref=car",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "※12/31まで過去最高※JCB Biz ONE（一般）",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "22,000P",
+        "checkedAt": "2026-12-25",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=153353&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=153353&track_ref=car",
         "image": "visuals/about.svg"
       }
     ],
     "hapitas": [
-      {
-        "title": "【業界最高水準★最大13,500pt】楽天銀行 口座開設",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "1,500pt",
-        "checkedAt": "2026-12-24",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_1",
-        "href": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_1",
-        "image": "visuals/about.svg"
-      },
-      {
-        "title": "楽天カード【最短10日でハピタスポイント付与】",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "9,000pt",
-        "checkedAt": "2026-12-24",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/1594/apn/ranking_all_2",
-        "href": "https://hapitas.jp/item/detail/itemid/1594/apn/ranking_all_2",
-        "image": "visuals/about.svg"
-      },
       {
         "title": "【即増量キャンペーン実施中！】ふるなびマネー",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
         "rewardText": "0.5%",
-        "checkedAt": "2026-12-24",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_3",
-        "href": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_3",
+        "checkedAt": "2026-12-25",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_1",
+        "href": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_1",
         "image": "visuals/about.svg"
       },
       {
-        "title": "Oisix（オイシックス）のおためしセット",
+        "title": "【業界最高水準★最大13,500pt】楽天銀行 口座開設",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "1,000pt",
-        "checkedAt": "2026-12-24",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/56492/apn/ranking_all_4",
-        "href": "https://hapitas.jp/item/detail/itemid/56492/apn/ranking_all_4",
+        "rewardText": "1,500pt",
+        "checkedAt": "2026-12-25",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_2",
+        "href": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_2",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "※最大83,400円相当※【三井住友銀行】Olive口座開設",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "4,400pt",
+        "checkedAt": "2026-12-25",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/93718/apn/ranking_all_3",
+        "href": "https://hapitas.jp/item/detail/itemid/93718/apn/ranking_all_3",
         "image": "visuals/about.svg"
       },
       {
@@ -126,9 +115,20 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "8,000pt",
-        "checkedAt": "2026-12-24",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_5",
-        "href": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_5",
+        "checkedAt": "2026-12-25",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_4",
+        "href": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_4",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "【最大37,500円相当】三井住友カード（NL）",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "13,500pt",
+        "checkedAt": "2026-12-25",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/91934/apn/ranking_all_5",
+        "href": "https://hapitas.jp/item/detail/itemid/91934/apn/ranking_all_5",
         "image": "visuals/about.svg"
       }
     ],
@@ -249,6 +249,26 @@ window.POI_DAYS_MEDIA = {
   },
   "news": [
     {
+      "id": "b922f80b4e46b90763c9",
+      "site": "warau",
+      "siteName": "ワラウ",
+      "date": "2026-12-25",
+      "title": "【予告】じゃんけんちゃん開運！福袋キャンペーン",
+      "category": "キャンペーン",
+      "sourceUrl": "https://www.warau.jp/service/info/permalink/3186/",
+      "official": true
+    },
+    {
+      "id": "9d02726f85d205cd5103",
+      "site": "warau",
+      "siteName": "ワラウ",
+      "date": "2026-12-24",
+      "title": "【全員10pt＋抽選で最大3,000pt】年末年始お買い物キャンペーン",
+      "category": "キャンペーン",
+      "sourceUrl": "https://www.warau.jp/service/info/permalink/3247/",
+      "official": true
+    },
+    {
       "id": "c8596850e270d41fdc56",
       "site": "chobirich",
       "siteName": "ちょびリッチ",
@@ -269,6 +289,16 @@ window.POI_DAYS_MEDIA = {
       "official": true
     },
     {
+      "id": "2b6475466d6c254eb55c",
+      "site": "chobirich",
+      "siteName": "ちょびリッチ",
+      "date": "2026-12-21",
+      "title": "【交換先メンテナンス終了】 OZmallのＯＺポイント",
+      "category": "重要",
+      "sourceUrl": "https://help.chobirich.com/#block-440bff5a9dce8088b14ff80aee58f848",
+      "official": true
+    },
+    {
       "id": "bf1e7c09d500807169b7",
       "site": "warau",
       "siteName": "ワラウ",
@@ -276,36 +306,6 @@ window.POI_DAYS_MEDIA = {
       "title": "メンテナンスのお知らせ（12月22日 午前7:00〜午前10:00）",
       "category": "重要",
       "sourceUrl": "https://www.warau.jp/service/info/permalink/3210/",
-      "official": true
-    },
-    {
-      "id": "3476416d637cb09ea1ba",
-      "site": "warau",
-      "siteName": "ワラウ",
-      "date": "2026-12-17",
-      "title": "【緊急】メンテナンスのお知らせ（12月17日 22:30〜）",
-      "category": "重要",
-      "sourceUrl": "https://www.warau.jp/service/info/permalink/3209/",
-      "official": true
-    },
-    {
-      "id": "7c1cdd8dc0cbcb511095",
-      "site": "warau",
-      "siteName": "ワラウ",
-      "date": "2026-12-16",
-      "title": "読んで貯める ステップUPキャンペーン第3弾のお知らせ",
-      "category": "キャンペーン",
-      "sourceUrl": "https://www.warau.jp/service/info/permalink/3171/",
-      "official": true
-    },
-    {
-      "id": "16b58c81c1d08a549c02",
-      "site": "hapitas",
-      "siteName": "ハピタス",
-      "date": "2026-12-14",
-      "title": "年末年始のポイント交換スケジュールについて",
-      "category": "交換",
-      "sourceUrl": "https://hapitas.jp/notifications/detail/id/1966",
       "official": true
     }
   ],
@@ -417,13 +417,13 @@ window.POI_DAYS_MEDIA = {
     "moppy": {
       "status": "ok",
       "stale": false,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "sourceUrl": "https://pc.moppy.jp/ad/category_ranking/list.php"
     },
     "hapitas": {
       "status": "ok",
       "stale": false,
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "sourceUrl": "https://hapitas.jp/ranking/"
     },
     "warau": {
@@ -440,11 +440,11 @@ window.POI_DAYS_MEDIA = {
     }
   },
   "recommendation": {
-    "siteId": "hapitas",
-    "siteName": "ハピタス",
-    "title": "【業界最高水準★最大13,500pt】楽天銀行 口座開設",
-    "rewardText": "1,500pt",
-    "checkedAt": "2026-12-24",
-    "sourceHref": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_1"
+    "siteId": "moppy",
+    "siteName": "モッピー",
+    "title": "【過去最高還元】コスモ・ザ・カード・オーパス（Mastercard限定）",
+    "rewardText": "13,000P",
+    "checkedAt": "2026-12-25",
+    "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=162474&track_ref=car"
   }
 };
