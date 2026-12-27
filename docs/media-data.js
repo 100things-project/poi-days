@@ -20,12 +20,12 @@ window.POI_DAYS_MEDIA = {
   "rankings": {
     "moppy": [
       {
-        "title": "※明日まで過去最高★25,000P※【三井住友銀行】Olive口座開設",
+        "title": "※本日まで過去最高★25,000P※【三井住友銀行】Olive口座開設",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
         "rewardText": "4,400P",
-        "checkedAt": "2026-12-26",
+        "checkedAt": "2026-12-27",
         "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
         "href": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
         "image": "visuals/about.svg"
@@ -36,42 +36,42 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "13,000P",
-        "checkedAt": "2026-12-26",
+        "checkedAt": "2026-12-27",
         "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=162474&track_ref=car",
         "href": "https://pc.moppy.jp/ad/detail.php?site_id=162474&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
-        "title": "三井住友カード Trunkオーナーズ ゴールド",
+        "title": "CAMEL[100万円以上の投資完了]",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "24,000P",
-        "checkedAt": "2026-12-26",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=161166&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=161166&track_ref=car",
+        "rewardText": "120,000P",
+        "checkedAt": "2026-12-27",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=159581&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=159581&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
-        "title": "※12/31まで過去最高※JCB Biz ONE（一般）",
+        "title": "※31日まで17,000P※アイフル",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "22,000P",
-        "checkedAt": "2026-12-26",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=153353&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=153353&track_ref=car",
+        "rewardText": "15,000P",
+        "checkedAt": "2026-12-27",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=159738&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=159738&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
-        "title": "povo（ポヴォ）2.0",
+        "title": "アメリカン・エキスプレス・ビジネス・ゴールド・カード",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "3,300P",
-        "checkedAt": "2026-12-26",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=157738&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=157738&track_ref=car",
+        "rewardText": "5,000P",
+        "checkedAt": "2026-12-27",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=138222&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=138222&track_ref=car",
         "image": "visuals/about.svg"
       }
     ],
@@ -82,9 +82,20 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "0.5%",
-        "checkedAt": "2026-12-26",
+        "checkedAt": "2026-12-27",
         "sourceHref": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_1",
         "href": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_1",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "進研ゼミ・こどもちゃれんじ",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "600pt",
+        "checkedAt": "2026-12-27",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/67177/apn/ranking_all_2",
+        "href": "https://hapitas.jp/item/detail/itemid/67177/apn/ranking_all_2",
         "image": "visuals/about.svg"
       },
       {
@@ -93,31 +104,9 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "1,500pt",
-        "checkedAt": "2026-12-26",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_2",
-        "href": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_2",
-        "image": "visuals/about.svg"
-      },
-      {
-        "title": "※最大87,400円相当※【三井住友銀行】Olive口座開設",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "4,400pt",
-        "checkedAt": "2026-12-26",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/93718/apn/ranking_all_3",
-        "href": "https://hapitas.jp/item/detail/itemid/93718/apn/ranking_all_3",
-        "image": "visuals/about.svg"
-      },
-      {
-        "title": "SBI証券（新規口座開設+50,000円以上入金）",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "8,000pt",
-        "checkedAt": "2026-12-26",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_4",
-        "href": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_4",
+        "checkedAt": "2026-12-27",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_3",
+        "href": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_3",
         "image": "visuals/about.svg"
       },
       {
@@ -126,9 +115,20 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "16,500pt",
-        "checkedAt": "2026-12-26",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/91934/apn/ranking_all_5",
-        "href": "https://hapitas.jp/item/detail/itemid/91934/apn/ranking_all_5",
+        "checkedAt": "2026-12-27",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/91934/apn/ranking_all_4",
+        "href": "https://hapitas.jp/item/detail/itemid/91934/apn/ranking_all_4",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "SBI証券（新規口座開設+50,000円以上入金）",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "8,000pt",
+        "checkedAt": "2026-12-27",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_5",
+        "href": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_5",
         "image": "visuals/about.svg"
       }
     ],
@@ -417,13 +417,13 @@ window.POI_DAYS_MEDIA = {
     "moppy": {
       "status": "ok",
       "stale": false,
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2026-12-27",
       "sourceUrl": "https://pc.moppy.jp/ad/category_ranking/list.php"
     },
     "hapitas": {
       "status": "ok",
       "stale": false,
-      "checkedAt": "2026-12-26",
+      "checkedAt": "2026-12-27",
       "sourceUrl": "https://hapitas.jp/ranking/"
     },
     "warau": {
@@ -440,11 +440,11 @@ window.POI_DAYS_MEDIA = {
     }
   },
   "recommendation": {
-    "siteId": "hapitas",
-    "siteName": "ハピタス",
-    "title": "【即増量キャンペーン実施中！】ふるなびマネー",
-    "rewardText": "0.5%",
-    "checkedAt": "2026-12-26",
-    "sourceHref": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_1"
+    "siteId": "moppy",
+    "siteName": "モッピー",
+    "title": "※本日まで過去最高★25,000P※【三井住友銀行】Olive口座開設",
+    "rewardText": "4,400P",
+    "checkedAt": "2026-12-27",
+    "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car"
   }
 };

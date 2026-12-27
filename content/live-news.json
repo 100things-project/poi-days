@@ -1,7 +1,7 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-26T10:00:13+09:00",
+  "generatedAt": "2026-12-27T09:29:34+09:00",
   "items": [
     {
       "id": "b922f80b4e46b90763c9",
@@ -231,27 +231,27 @@
       "fetchedAt": null,
       "sourceUrl": "https://pc.moppy.jp/news/",
       "count": 0,
-      "lastErrorAt": "2026-12-26T10:00:11+09:00",
+      "lastErrorAt": "2026-12-27T09:29:31+09:00",
       "lastError": "no dated official news links found"
     },
     "hapitas": {
       "name": "ハピタス",
       "status": "ok",
-      "fetchedAt": "2026-12-26T10:00:11+09:00",
+      "fetchedAt": "2026-12-27T09:29:32+09:00",
       "sourceUrl": "https://hapitas.jp/notifications/list",
       "count": 8
     },
     "warau": {
       "name": "ワラウ",
       "status": "ok",
-      "fetchedAt": "2026-12-26T10:00:12+09:00",
+      "fetchedAt": "2026-12-27T09:29:33+09:00",
       "sourceUrl": "https://www.warau.jp/service/info/",
       "count": 10
     },
     "chobirich": {
       "name": "ちょびリッチ",
       "status": "ok",
-      "fetchedAt": "2026-12-26T10:00:13+09:00",
+      "fetchedAt": "2026-12-27T09:29:34+09:00",
       "sourceUrl": "https://help.chobirich.com/",
       "count": 4
     }
