@@ -20,25 +20,14 @@ window.POI_DAYS_MEDIA = {
   "rankings": {
     "moppy": [
       {
-        "title": "【12/31まで過去最高還元】コスモ・ザ・カード・オーパス（Mastercard限定）",
+        "title": "【12/31まで合計15,000P】楽天銀行 口座開設",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "13,000P",
-        "checkedAt": "2026-12-30",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=162474&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=162474&track_ref=car",
-        "image": "visuals/about.svg"
-      },
-      {
-        "title": "※12/31まで過去最高※JCB Biz ONE（一般）",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "22,000P",
-        "checkedAt": "2026-12-30",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=153353&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=153353&track_ref=car",
+        "rewardText": "1,500P",
+        "checkedAt": "2026-12-31",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=102667&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=102667&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
@@ -47,31 +36,42 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "24,000P",
-        "checkedAt": "2026-12-30",
+        "checkedAt": "2026-12-31",
         "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=161166&track_ref=car",
         "href": "https://pc.moppy.jp/ad/detail.php?site_id=161166&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
-        "title": "【12/31まで合計15,000P】楽天銀行 口座開設",
+        "title": "※独占24,000P※【三井住友銀行】Olive口座開設",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "1,500P",
-        "checkedAt": "2026-12-30",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=102667&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=102667&track_ref=car",
+        "rewardText": "4,400P",
+        "checkedAt": "2026-12-31",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
-        "title": "【過去最高還元】dカード GOLD［新規申込限定］",
+        "title": "※過去最高還元※TSON FUNDING【100万円投資完了】運用期間短期1年未満",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "28,000P",
-        "checkedAt": "2026-12-30",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=151298&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=151298&track_ref=car",
+        "rewardText": "100,000P",
+        "checkedAt": "2026-12-31",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=158016&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=158016&track_ref=car",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "※12/31まで過去最高※JCB Biz ONE（一般）",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "22,000P",
+        "checkedAt": "2026-12-31",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=153353&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=153353&track_ref=car",
         "image": "visuals/about.svg"
       }
     ],
@@ -82,7 +82,7 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "0.5%",
-        "checkedAt": "2026-12-30",
+        "checkedAt": "2026-12-31",
         "sourceHref": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_1",
         "href": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_1",
         "image": "visuals/about.svg"
@@ -93,20 +93,9 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "16,000pt",
-        "checkedAt": "2026-12-30",
+        "checkedAt": "2026-12-31",
         "sourceHref": "https://hapitas.jp/item/detail/itemid/102530/apn/ranking_all_2",
         "href": "https://hapitas.jp/item/detail/itemid/102530/apn/ranking_all_2",
-        "image": "visuals/about.svg"
-      },
-      {
-        "title": "【年末大還元★最大14,000pt】楽天銀行 口座開設",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "1,500pt",
-        "checkedAt": "2026-12-30",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_3",
-        "href": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_3",
         "image": "visuals/about.svg"
       },
       {
@@ -115,9 +104,20 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "18,000pt",
-        "checkedAt": "2026-12-30",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/73806/apn/ranking_all_4",
-        "href": "https://hapitas.jp/item/detail/itemid/73806/apn/ranking_all_4",
+        "checkedAt": "2026-12-31",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/73806/apn/ranking_all_3",
+        "href": "https://hapitas.jp/item/detail/itemid/73806/apn/ranking_all_3",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "【年末大還元★最大14,000pt】楽天銀行 口座開設",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "1,500pt",
+        "checkedAt": "2026-12-31",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_4",
+        "href": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_4",
         "image": "visuals/about.svg"
       },
       {
@@ -126,7 +126,7 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "8,000pt",
-        "checkedAt": "2026-12-30",
+        "checkedAt": "2026-12-31",
         "sourceHref": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_5",
         "href": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_5",
         "image": "visuals/about.svg"
@@ -417,13 +417,13 @@ window.POI_DAYS_MEDIA = {
     "moppy": {
       "status": "ok",
       "stale": false,
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "sourceUrl": "https://pc.moppy.jp/ad/category_ranking/list.php"
     },
     "hapitas": {
       "status": "ok",
       "stale": false,
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "sourceUrl": "https://hapitas.jp/ranking/"
     },
     "warau": {
@@ -440,11 +440,11 @@ window.POI_DAYS_MEDIA = {
     }
   },
   "recommendation": {
-    "siteId": "hapitas",
-    "siteName": "ハピタス",
-    "title": "【即増量キャンペーン実施中！】ふるなびマネー",
-    "rewardText": "0.5%",
-    "checkedAt": "2026-12-30",
-    "sourceHref": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_1"
+    "siteId": "moppy",
+    "siteName": "モッピー",
+    "title": "【12/31まで合計15,000P】楽天銀行 口座開設",
+    "rewardText": "1,500P",
+    "checkedAt": "2026-12-31",
+    "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=102667&track_ref=car"
   }
 };
