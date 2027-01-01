@@ -1,7 +1,7 @@
 {
   "version": 1,
   "timezone": "Asia/Tokyo",
-  "generatedAt": "2026-12-31T10:34:39+09:00",
+  "generatedAt": "2027-01-01T10:50:36+09:00",
   "sites": {
     "moppy": {
       "name": "モッピー",
@@ -9,53 +9,53 @@
       "status": "ok",
       "stale": false,
       "sourceUrl": "https://pc.moppy.jp/ad/category_ranking/list.php",
-      "fetchedAt": "2026-12-31T10:34:40+09:00",
-      "checkedAt": "2026-12-31",
+      "fetchedAt": "2027-01-01T10:50:37+09:00",
+      "checkedAt": "2027-01-01",
       "items": [
         {
           "rank": 1,
-          "title": "【12/31まで合計15,000P】楽天銀行 口座開設",
+          "title": "【PR】creal PB(年収1,000万円以上)【不動産投資個別面談/クリアルPB】",
+          "rewardText": "90,000P",
+          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=159063&track_ref=car",
+          "sample": false,
+          "verified": true,
+          "checkedAt": "2027-01-01"
+        },
+        {
+          "rank": 2,
+          "title": "JCB Biz ONE（一般）",
+          "rewardText": "20,000P",
+          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=153353&track_ref=car",
+          "sample": false,
+          "verified": true,
+          "checkedAt": "2027-01-01"
+        },
+        {
+          "rank": 3,
+          "title": "楽天銀行 口座開設",
           "rewardText": "1,500P",
           "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=102667&track_ref=car",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-31"
-        },
-        {
-          "rank": 2,
-          "title": "三井住友カード Trunkオーナーズ ゴールド",
-          "rewardText": "24,000P",
-          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=161166&track_ref=car",
-          "sample": false,
-          "verified": true,
-          "checkedAt": "2026-12-31"
-        },
-        {
-          "rank": 3,
-          "title": "※独占24,000P※【三井住友銀行】Olive口座開設",
-          "rewardText": "4,400P",
-          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=155058&track_ref=car",
-          "sample": false,
-          "verified": true,
-          "checkedAt": "2026-12-31"
+          "checkedAt": "2027-01-01"
         },
         {
           "rank": 4,
-          "title": "※過去最高還元※TSON FUNDING【100万円投資完了】運用期間短期1年未満",
-          "rewardText": "100,000P",
-          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=158016&track_ref=car",
+          "title": "みんなのFX（新規口座開設申込後、90日以内に初回入金50万円+新規200lot以上の取引完了）/トレイダーズ証券",
+          "rewardText": "40,000P",
+          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=162521&track_ref=car",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-31"
+          "checkedAt": "2027-01-01"
         },
         {
           "rank": 5,
-          "title": "※12/31まで過去最高※JCB Biz ONE（一般）",
-          "rewardText": "22,000P",
-          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=153353&track_ref=car",
+          "title": "【年収1500万円以上】マンション投資 個別面談 / JPリターンズ",
+          "rewardText": "120,000P",
+          "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=160990&track_ref=car",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-31"
+          "checkedAt": "2027-01-01"
         }
       ]
     },
@@ -65,8 +65,8 @@
       "status": "ok",
       "stale": false,
       "sourceUrl": "https://hapitas.jp/ranking/",
-      "fetchedAt": "2026-12-31T10:34:42+09:00",
-      "checkedAt": "2026-12-31",
+      "fetchedAt": "2027-01-01T10:50:39+09:00",
+      "checkedAt": "2027-01-01",
       "items": [
         {
           "rank": 1,
@@ -75,16 +75,16 @@
           "sourceHref": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_1",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-31"
+          "checkedAt": "2027-01-01"
         },
         {
           "rank": 2,
-          "title": "✨過去最高還元✨12/31まで！コスモ・ザ・カード・オーパス（Mastercard・15L以上の給油）",
-          "rewardText": "16,000pt",
+          "title": "コスモ・ザ・カード・オーパス",
+          "rewardText": "6,000pt",
           "sourceHref": "https://hapitas.jp/item/detail/itemid/102530/apn/ranking_all_2",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-31"
+          "checkedAt": "2027-01-01"
         },
         {
           "rank": 3,
@@ -93,25 +93,25 @@
           "sourceHref": "https://hapitas.jp/item/detail/itemid/73806/apn/ranking_all_3",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-31"
+          "checkedAt": "2027-01-01"
         },
         {
           "rank": 4,
-          "title": "【年末大還元★最大14,000pt】楽天銀行 口座開設",
+          "title": "【ハピチャレ実施中★最大10,000pt】楽天銀行 口座開設",
           "rewardText": "1,500pt",
           "sourceHref": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_4",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-31"
+          "checkedAt": "2027-01-01"
         },
         {
           "rank": 5,
-          "title": "SBI証券（新規口座開設+50,000円以上入金）",
-          "rewardText": "8,000pt",
-          "sourceHref": "https://hapitas.jp/item/detail/itemid/53979/apn/ranking_all_5",
+          "title": "新規povo2.0プランのeSIM有効化+3日以内のトッピング購入",
+          "rewardText": "6,000pt",
+          "sourceHref": "https://hapitas.jp/item/detail/itemid/94134/apn/ranking_all_5",
           "sample": false,
           "verified": true,
-          "checkedAt": "2026-12-31"
+          "checkedAt": "2027-01-01"
         }
       ]
     },
@@ -170,7 +170,7 @@
           "checkedAt": "2026-12-16"
         }
       ],
-      "lastErrorAt": "2026-12-31T10:34:42+09:00",
+      "lastErrorAt": "2027-01-01T10:50:39+09:00",
       "lastError": "unsafe public source URL"
     },
     "chobirich": {
@@ -230,8 +230,8 @@
           "checkedAt": "2026-10-16"
         }
       ],
-      "lastErrorAt": "2026-12-31T10:34:43+09:00",
-      "lastError": "expected 5 ranking rows, got 0"
+      "lastErrorAt": "2027-01-01T10:50:40+09:00",
+      "lastError": "403 Client Error: Forbidden for url: https://www.chobirich.com/georestricted/index.html"
     }
   }
 }
