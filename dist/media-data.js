@@ -20,82 +20,71 @@ window.POI_DAYS_MEDIA = {
   "rankings": {
     "moppy": [
       {
-        "title": "【PR】creal PB(年収1,000万円以上)【不動産投資個別面談/クリアルPB】",
+        "title": "※1/3まで過去最高★12,000P※ライフカード（利用）",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "90,000P",
-        "checkedAt": "2027-01-01",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=159063&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=159063&track_ref=car",
+        "rewardText": "12,000P",
+        "checkedAt": "2027-01-02",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=100826&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=100826&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
-        "title": "JCB Biz ONE（一般）",
+        "title": "【過去最高】★5日まで17,000P★三井住友カード（NL）",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "20,000P",
-        "checkedAt": "2027-01-01",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=153353&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=153353&track_ref=car",
+        "rewardText": "17,000P",
+        "checkedAt": "2027-01-02",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=149052&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=149052&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
-        "title": "楽天銀行 口座開設",
+        "title": "【年収700万円以上】マンション投資 個別面談 / JPリターンズ",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "1,500P",
-        "checkedAt": "2027-01-01",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=102667&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=102667&track_ref=car",
+        "rewardText": "80,000P",
+        "checkedAt": "2027-01-02",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=142718&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=142718&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
-        "title": "みんなのFX（新規口座開設申込後、90日以内に初回入金50万円+新規200lot以上の取引完了）/トレイダーズ証券",
+        "title": "三井住友カード Trunkオーナーズ ゴールド",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "40,000P",
-        "checkedAt": "2027-01-01",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=162521&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=162521&track_ref=car",
+        "rewardText": "24,000P",
+        "checkedAt": "2027-01-02",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=161166&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=161166&track_ref=car",
         "image": "visuals/about.svg"
       },
       {
-        "title": "【年収1500万円以上】マンション投資 個別面談 / JPリターンズ",
+        "title": "【1/4まで超還元】Hulu（フールー）",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "120,000P",
-        "checkedAt": "2027-01-01",
-        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=160990&track_ref=car",
-        "href": "https://pc.moppy.jp/ad/detail.php?site_id=160990&track_ref=car",
+        "rewardText": "3,600P",
+        "checkedAt": "2027-01-02",
+        "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=158473&track_ref=car",
+        "href": "https://pc.moppy.jp/ad/detail.php?site_id=158473&track_ref=car",
         "image": "visuals/about.svg"
       }
     ],
     "hapitas": [
       {
-        "title": "【即増量キャンペーン実施中！】ふるなびマネー",
+        "title": "自動システム アクセスオンライン説明会",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "0.5%",
-        "checkedAt": "2027-01-01",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_1",
-        "href": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_1",
-        "image": "visuals/about.svg"
-      },
-      {
-        "title": "コスモ・ザ・カード・オーパス",
-        "category": "公式ランキング",
-        "sample": false,
-        "verified": true,
-        "rewardText": "6,000pt",
-        "checkedAt": "2027-01-01",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/102530/apn/ranking_all_2",
-        "href": "https://hapitas.jp/item/detail/itemid/102530/apn/ranking_all_2",
+        "rewardText": "8,000pt",
+        "checkedAt": "2027-01-02",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/104160/apn/ranking_all_1",
+        "href": "https://hapitas.jp/item/detail/itemid/104160/apn/ranking_all_1",
         "image": "visuals/about.svg"
       },
       {
@@ -104,20 +93,20 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "18,000pt",
-        "checkedAt": "2027-01-01",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/73806/apn/ranking_all_3",
-        "href": "https://hapitas.jp/item/detail/itemid/73806/apn/ranking_all_3",
+        "checkedAt": "2027-01-02",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/73806/apn/ranking_all_2",
+        "href": "https://hapitas.jp/item/detail/itemid/73806/apn/ranking_all_2",
         "image": "visuals/about.svg"
       },
       {
-        "title": "【ハピチャレ実施中★最大10,000pt】楽天銀行 口座開設",
+        "title": "【最大41,000円相当】三井住友カード（NL）",
         "category": "公式ランキング",
         "sample": false,
         "verified": true,
-        "rewardText": "1,500pt",
-        "checkedAt": "2027-01-01",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_4",
-        "href": "https://hapitas.jp/item/detail/itemid/94532/apn/ranking_all_4",
+        "rewardText": "17,000pt",
+        "checkedAt": "2027-01-02",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/91934/apn/ranking_all_3",
+        "href": "https://hapitas.jp/item/detail/itemid/91934/apn/ranking_all_3",
         "image": "visuals/about.svg"
       },
       {
@@ -126,9 +115,20 @@ window.POI_DAYS_MEDIA = {
         "sample": false,
         "verified": true,
         "rewardText": "6,000pt",
-        "checkedAt": "2027-01-01",
-        "sourceHref": "https://hapitas.jp/item/detail/itemid/94134/apn/ranking_all_5",
-        "href": "https://hapitas.jp/item/detail/itemid/94134/apn/ranking_all_5",
+        "checkedAt": "2027-01-02",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/94134/apn/ranking_all_4",
+        "href": "https://hapitas.jp/item/detail/itemid/94134/apn/ranking_all_4",
+        "image": "visuals/about.svg"
+      },
+      {
+        "title": "✅年始大チャンース✅エポスカード【最短4日付与】",
+        "category": "公式ランキング",
+        "sample": false,
+        "verified": true,
+        "rewardText": "14,300pt",
+        "checkedAt": "2027-01-02",
+        "sourceHref": "https://hapitas.jp/item/detail/itemid/97154/apn/ranking_all_5",
+        "href": "https://hapitas.jp/item/detail/itemid/97154/apn/ranking_all_5",
         "image": "visuals/about.svg"
       }
     ],
@@ -417,13 +417,13 @@ window.POI_DAYS_MEDIA = {
     "moppy": {
       "status": "ok",
       "stale": false,
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "sourceUrl": "https://pc.moppy.jp/ad/category_ranking/list.php"
     },
     "hapitas": {
       "status": "ok",
       "stale": false,
-      "checkedAt": "2027-01-01",
+      "checkedAt": "2027-01-02",
       "sourceUrl": "https://hapitas.jp/ranking/"
     },
     "warau": {
@@ -440,11 +440,11 @@ window.POI_DAYS_MEDIA = {
     }
   },
   "recommendation": {
-    "siteId": "hapitas",
-    "siteName": "ハピタス",
-    "title": "【即増量キャンペーン実施中！】ふるなびマネー",
-    "rewardText": "0.5%",
-    "checkedAt": "2027-01-01",
-    "sourceHref": "https://hapitas.jp/item/detail/itemid/99579/apn/ranking_all_1"
+    "siteId": "moppy",
+    "siteName": "モッピー",
+    "title": "※1/3まで過去最高★12,000P※ライフカード（利用）",
+    "rewardText": "12,000P",
+    "checkedAt": "2027-01-02",
+    "sourceHref": "https://pc.moppy.jp/ad/detail.php?site_id=100826&track_ref=car"
   }
 };
